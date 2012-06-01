@@ -1,4 +1,4 @@
 #Welcome to the dnspod-sr wiki!
 
-- [程序架构] (arch)
-- [FAQ] (FAQ)
+- [程序架构] (wiki/arch)
+- [FAQ] (wiki/FAQ)
